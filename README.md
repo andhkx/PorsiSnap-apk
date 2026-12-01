@@ -1,23 +1,39 @@
 # PorsiSnap APK
 
 Aplikasi Android PorsiSnap (pembungkus WebView `https://porsisnap.web.id`).
+Saat dibuka langsung ke **Beranda `/home`**, bukan ke landing page marketing
+(landing itu untuk pengunjung baru lewat Google).
 
-## Unduh
+## Rilis
 
-Tombol unduh langsung:
+APK terbaru ada di tab **[Releases](../../releases/latest)** repo ini
+(nama file `PorsiSnap.apk`). `master` menyimpan salinan terakhir.
+
+| Versi | Isi |
+| --- | --- |
+| 1.2 (code 3) | Beranda langsung saat buka (`server.appStartPath="/home"`), izin kamera/mikrofon, login Google kembali ke aplikasi, ikon PorsiSnap |
+| 1.0 (code 1) | Versi pertama |
+
+Atau unduh langsung:
 
 https://github.com/andhkx/porsisnap-apk/raw/main/PorsiSnap.apk
 
 ## Pasang
 
-1. Buka tautan di atas lewat browser HP, tekan **Download** (kalau muncul halaman kode, tekan ikon unduh / tautan berlabel "Download").
-2. Buka file `PorsiSnap.apk` di notifikasi atau aplikasi Files.
+1. Buka tautan APK di browser HP, tekan **Download**.
+2. Buka file `PorsiSnap.apk` di notifikasi / aplikasi Files.
 3. Kalau diminta, izinkan **Install unknown apps** untuk browser/Files.
 4. Tekan **Install** lalu **Open**.
-5. Saat aplikasi pertama kali dibuka, izinkan **notifikasi** agar Alarm Makan berbunyi tepat waktu.
+5. Saat aplikasi pertama dibuka: izinkan **notifikasi** (Alarm Makan),
+   lalu **kamera** dan **mikrofon** (scan foto & Voice Note).
 
 ## Catatan
 
-- Ini build debug, belum di Play Store, dan bukan versi bertanda tangan rilis.
-- Ukuran 3,97 MB (4.166.551 byte), package `id.porsisnap.app`, `minSdk 24`.
-- Aplikasi membungkus situs web produksi, jadi pembaruan fitur web langsung ikut tanpa perlu memasang APK baru. Pasang ulang APK hanya kalau ada perubahan kode native atau izin.
+- Build debug, belum di Play Store, belum bertanda tangan rilis.
+- Package `id.porsisnap.app`, `minSdk 24`.
+- Aplikasi membungkus situs web produksi, jadi fitur web terbaru langsung ikut
+  tanpa memasang APK baru. Pasang ulang APK hanya kalau ada perubahan kode
+  native atau izin.
+- Login Google di aplikasi butuh Redirect URL
+  `id.porsisnap.app://auth-callback` terdaftar di Supabase
+  (Authentication > URL Configuration).
