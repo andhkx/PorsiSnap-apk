@@ -15,9 +15,9 @@ APK terbaru ada di tab **[Releases](../../releases/latest)** repo ini
 | 1.2 (code 3) | Beranda langsung saat buka (`server.appStartPath="/home"`), izin kamera/mikrofon, login Google kembali ke aplikasi, ikon PorsiSnap |
 | 1.0 (code 1) | Versi pertama |
 
-Atau unduh langsung:
+Atau unduh langsung (tautan ini selalu menunjuk rilis terbaru):
 
-https://github.com/andhkx/porsisnap-apk/raw/main/PorsiSnap.apk
+https://github.com/andhkx/porsisnap-apk/releases/latest/download/PorsiSnap.apk
 
 ## Pasang
 
