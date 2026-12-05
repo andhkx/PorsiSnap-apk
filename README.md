@@ -18,7 +18,7 @@ APK terbaru ada di tab **[Releases](../../releases/latest)** repo ini.
 
 Unduh langsung:
 
-https://github.com/andhkx/porsisnap-apk/releases/latest/download/PorsiSnap_v1.8.apk
+https://github.com/andhkx/porsisnap-apk/raw/main/PorsiSnap_v1.8.apk
 
 ## Pasang
 
